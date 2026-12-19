@@ -1,5 +1,7 @@
 # xuexitong-playbook · 学习通 / 超星自动化知识库
 
+**仓库地址：<https://github.com/wuhua080011lh-coder/xuexitong-playbook>**
+
 一个**纯静态、可离线浏览**的站点，加上一套基于**浏览器同源接口**的实操方法论。
 
 - 站点镜像了 GitHub 上「学习通刷课 / 超星自动化」相关开源项目的**目录结构与要点摘要**（源码仅在本地镜像，不入库）；
