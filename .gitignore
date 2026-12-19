@@ -1,0 +1,19 @@
+# 第三方仓库镜像（包含完整源码，遵守各自 LICENSE，不随本仓库分发）
+site/repos/
+
+# 单仓库详情数据（内联了第三方 README 与源码内容）
+site/data/repos/
+
+# 抓取过程的原始缓存（API 响应、镜像状态）
+data/_raw/
+
+# 历史归档文件
+legacy/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.log
